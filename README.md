@@ -6,6 +6,12 @@
 המאגר נבנה אוטומטית. תוכן החוקים והצעות החוק מגיע רק מהרשומות הרשמיות של הכנסת ומספר החוקים הפתוח,
 בלי ניסוח, עריכה או סיכום בידי אדם או מודל.
 
+[![מהצעה לחוק](https://knesset.live/lawbook/cards/flow.svg)](https://knesset.live/lawbook/cards.html#flow)
+
+[![חברי הכנסת בהצבעה האחרונה](https://knesset.live/lawbook/cards/vote.svg)](https://knesset.live/lawbook/cards.html#vote)
+
+[![ח״כ במוקד](https://knesset.live/lawbook/cards/spot.svg)](https://knesset.live/lawbook/cards.html#spot)
+
 ## מה יש כאן
 
 | בכנסת | במאגר |
