@@ -1,10 +1,20 @@
 <div dir="rtl">
 
-# ספר החוקים של מדינת ישראל, כמאגר git
+![ספר החוקים של מדינת ישראל](https://knesset.live/static/lawbook-cover.png)
 
 החוקים שסטטוסם תקף או טרם נכנס לתוקף, קובץ Markdown לכל חוק בתיקייה `laws/`, והצעות החוק של הכנסת ה־26 כבקשות משיכה (pull requests).
 המאגר נבנה אוטומטית. תוכן החוקים והצעות החוק מגיע רק מהרשומות הרשמיות של הכנסת ומספר החוקים הפתוח,
 בלי ניסוח, עריכה או סיכום בידי אדם או מודל.
+
+[![המאגר במספרים](https://knesset.live/lawbook/cards/inventory.svg)](https://knesset.live/lawbook/#activity)
+
+## יומן החקיקה
+
+[![רשומת ועדה אחרונה](https://knesset.live/lawbook/cards/recent.svg)](https://knesset.live/lawbook/records/recent)
+
+[![דיון מתוכנן](https://knesset.live/lawbook/cards/upcoming.svg)](https://knesset.live/lawbook/records/upcoming)
+
+[![מצב המאגר](https://knesset.live/lawbook/cards/status.svg)](https://knesset.live/lawbook/#activity)
 
 [![מהצעה לחוק](https://knesset.live/lawbook/cards/flow.svg)](https://knesset.live/lawbook/#journey)
 
